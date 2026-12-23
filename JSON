@@ -1,0 +1,10 @@
+{
+  "name": "Ilm Olami",
+  "short_name": "Ilm Olami",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#0f766e",
+  "icons": []
+}
